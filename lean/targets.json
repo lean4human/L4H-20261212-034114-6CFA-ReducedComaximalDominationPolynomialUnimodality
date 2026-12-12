@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-034114-6CFA-ReducedComaximalDominationPolynomialUnimodality",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer $n>1$, let $G_n=\\mathcal G(\\mathbb Z/n\\mathbb Z)$ be the reduced comaximal graph. Its vertices are the nonunits outside the Jacobson radical. Distinct vertices are adjacent if their principal ideals sum to the whole ring. A vertex set is dominating if each vertex outside it has a neighbor in it.\n\nWrite $N_n=|V(G_n)|$ and let $d_{n,j}$ count the dominating sets of size $j$. The domination polynomial is\n$$\nD(G_n;x)=\\sum_{j=0}^{N_n}d_{n,j}x^j.\n$$\nIs it unimodal for every $n>1$? In other words, does each such $n$ admit an index $0\\le m\\le N_n$ such that\n$$\nd_{n,0}\\le\\cdots\\le d_{n,m}\\ge\\cdots\\ge d_{n,N_n}?\n$$",
+          "title": "Unimodality of domination polynomials of reduced comaximal graphs over residue rings",
+          "value": "The question asks whether the numbers of dominating sets, ordered by size, always rise to a peak and then fall, with ties allowed."
+        },
+        "zh": {
+          "statement": "对每个整数 $n>1$，令 $G_n=\\mathcal G(\\mathbb Z/n\\mathbb Z)$ 为约化共极大图。其顶点为 Jacobson 根基以外的非单位，两个不同顶点相邻当且仅当它们生成的主理想之和为全环。若一个顶点集之外的每个顶点都在该集中有邻点，则该集为支配集。\n\n记 $N_n=|V(G_n)|$，令 $d_{n,j}$ 为大小为 $j$ 的支配集个数。支配多项式为\n$$\nD(G_n;x)=\\sum_{j=0}^{N_n}d_{n,j}x^j.\n$$\n对每个 $n>1$，该多项式的系数序列是否单峰？也就是说，每个这样的 $n$ 是否都有一个指标 $0\\le m\\le N_n$，使得\n$$\nd_{n,0}\\le\\cdots\\le d_{n,m}\\ge\\cdots\\ge d_{n,N_n}?\n$$",
+          "title": "剩余类环的约化共极大图的支配多项式单峰性",
+          "value": "该问题考察按大小排列的支配集计数是否总能先弱增后弱减，允许相邻项相等。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Elham Mehdi-Nezhad"
+        ],
+        "locator": "Section Seven, Problem Seven dot Three, the unimodality question for the domination polynomial in Theorem Five dot Five.",
+        "path": "README.md",
+        "prior_credit": "Mehdi-Nezhad derived the formula for the reduced graph and posed the question.",
+        "revision": "32d71906084ec39326aeb94a20b7dde66c93a168",
+        "sha256": "676468eecc995b015f2499dec6ac0c1c01d62d432f5277b2d0ce9643e9849e44"
+      },
+      "state": "preparing",
+      "target_digest": "9bc2c1f2d966c90ee99265a791991d6b814a44bb2ceca946fc94076490ff2ef0"
+    }
+  }
 }
